@@ -1,25 +1,60 @@
-# Projetos, Dados & Automações em Python
+# Python — Projetos e Automações
 
-Repositório dedicado a aplicações desenvolvidas em **Python**, reunindo soluções de **qualidade e persistência de dados (SQLite)**, **automação de processos** e **lógica de programação**.
+Coleção de projetos desenvolvidos em Python abrangendo aplicações desktop (Tkinter + SQLite), automação de arquivos, simulação de atendimento técnico via terminal e jogos (Pygame).
 
-> **Projetos de Inteligência Artificial & Machine Learning:** Modelos supervisionados (KNN, Árvores de Decisão ID3) e notebooks analíticos estão reunidos em repositório dedicado no meu perfil.
-
----
-
-## Estrutura & Projetos
-
-### `01_Dados_e_Aplicacoes_Desktop/`
-* **`cadastro-cliente-tkinter.py`**: Aplicação desktop com interface gráfica (**Tkinter**) integrada a banco de dados relacional **SQLite**. Implementa regras de *Data Quality* na entrada (validação de domínio de e-mail, verificação de cidade e restrição numérica para telefone) e exportação direta das bases tratadas para **CSV**.
-
-### `02_Automacao_e_CLI/`
-* **`chatbot_suporte_internet.py`**: Assistente conversacional em terminal (POO) para triagem de suporte técnico de internet, com reconhecimento de intenção por palavras-chave (`unicodedata` + `re`), autodiagnóstico guiado e abertura/consulta de protocolos em **SQLite**.
-* **`organizador_arquivos.py`**: Script de automação de diretórios utilizando `os` e `tkinter.filedialog` com mapeamento dinâmico via dicionários para categorizar e mover arquivos automaticamente por extensão.
-
-### `03_Logica_e_Jogos/`
-* **`Snake_Game.py`**: Implementação clássica do jogo da cobrinha com efeitos sonoros integrados, voltada ao exercício de estruturas de repetição, controle de estado e lógica orientada a eventos.
+> Como a maioria das pessoas não vai clonar e executar cada script localmente, este README apresenta capturas de tela e o funcionamento de cada projeto.
 
 ---
 
-## Tecnologias & Conceitos Aplicados
+## Sistema de Cadastro de Clientes
 
-`Python 3` • `SQLite` • `Tkinter` • `Expressões Regulares (Regex)` • `Programação Orientada a Objetos (POO)` • `Automação de Sistema (OS)` • `Exportação CSV / Data Quality`
+Aplicação desktop construída com **Tkinter** e **SQLite** para cadastro, consulta, exclusão e exportação de registros de clientes em formato **CSV**, com validações de preenchimento, e-mail, telefone e cidade.
+
+### Tela Inicial
+![Sistema de Cadastro de Clientes - Vazio](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/cadastro_vazio.png)
+
+### Exemplo com Registro Cadastrado
+![Sistema de Cadastro de Clientes - Preenchido](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/cadastro_preenchido.png)
+
+---
+
+## Organizador Automático de Arquivos
+
+Script de automação que abre uma janela gráfica (**Tkinter**) para o usuário escolher a pasta alvo e organiza automaticamente os arquivos em subpastas por extensão (como `Codigos` e `imagens`) utilizando bibliotecas nativas do sistema operacional (`os`, entre outras).
+
+### Antes da Organização
+![Pasta Antes da Organização](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/organizador_antes.png)
+
+### Depois da Organização
+![Pasta Depois da Organização](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/organizador_depois.png)
+
+*Observação:* documentos de texto do Microsoft Word (`.docx`/`.doc`) permanecem fora das subpastas na versão atual porque essa extensão não foi incluída nas regras de separação do código — basta adicionar a extensão desejada no dicionário de categorias para incluí-los.
+
+---
+
+## Central de Suporte Técnico — Fibra & Internet (Simulação CLI)
+
+Simulação de atendimento técnico via terminal que consulta o cadastro do cliente em **banco de dados (SQLite)**, oferece um menu interativo de problemas comuns (sem conexão, lentidão, Wi-Fi), executa um roteiro de diagnóstico e registra uma ordem de serviço para visita técnica quando o problema não é resolvido.
+
+### Início do Atendimento
+![Suporte Técnico - Início](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/suporte_inicio.png)
+
+### Menu Interativo
+![Suporte Técnico - Menu](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/suporte_menu.png)
+
+### Diagnóstico e Abertura de Ordem de Serviço
+![Suporte Técnico - Chamado](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/suporte_chamado.png)
+
+---
+
+## Snake Game (Pygame)
+
+Versão do clássico jogo da cobrinha desenvolvida com **Pygame**. Ao atravessar uma parede, a cobra reaparece no lado oposto da tela; o jogo encerra quando há colisão dela com o próprio corpo.
+
+### Gameplay
+![Snake Game - Gameplay](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/snake_jogo.png)
+
+### Tela de Game Over
+![Snake Game - Game Over](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/snake_gameover.png)
+
+*Observação para execução local:* caso utilize efeitos sonoros ou trilha musical, os arquivos de áudio precisam estar na mesma pasta do script para que o jogo carregue corretamente.
