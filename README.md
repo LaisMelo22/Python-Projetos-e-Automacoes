@@ -2,7 +2,7 @@
 
 Coleção de projetos desenvolvidos em Python abrangendo aplicações desktop (Tkinter + SQLite), automação de arquivos, simulação de atendimento técnico via terminal e jogos (Pygame).
 
-> Como a maioria das pessoas não vai clonar e executar cada script localmente, este README apresenta capturas de tela e o funcionamento de cada projeto.
+Abaixo estão as capturas de tela e um resumo do funcionamento de cada projeto.
 
 ---
 
@@ -35,9 +35,6 @@ Script de automação que abre uma janela gráfica (**Tkinter**) para o usuário
 ## Central de Suporte Técnico — Fibra & Internet (Simulação CLI)
 
 Simulação de atendimento técnico via terminal que consulta o cadastro do cliente em **banco de dados (SQLite)**, oferece um menu interativo de problemas comuns (sem conexão, lentidão, Wi-Fi), executa um roteiro de diagnóstico e registra uma ordem de serviço para visita técnica quando o problema não é resolvido.
-
-### Início do Atendimento
-![Suporte Técnico - Início](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/suporte_inicio.png)
 
 ### Menu Interativo
 ![Suporte Técnico - Menu](https://raw.githubusercontent.com/LaisMelo22/Python-Projetos-e-Automacoes/main/assets/suporte_menu.png)
